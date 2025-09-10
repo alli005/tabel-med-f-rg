@@ -1,0 +1,40 @@
+table,td{
+
+    
+    border: 1px solid black;
+    border-collapse: collapse;
+    margin: 30px;
+    padding: 6px;
+ 
+    
+    
+
+    
+}
+th{
+text-align: center;
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 10px;
+    
+    
+    
+}
+
+
+
+.blue{
+    background-color: blue;
+}
+.green{
+ background-color: green;
+}
+.red{
+    background-color: red;
+}
+.yellow{
+    background-color: yellow;
+}
+.black{
+    background-color: black;
+}
